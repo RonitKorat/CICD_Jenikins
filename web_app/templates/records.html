@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Iris Records</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Iris Predictions</h1>
+      {% if data %}
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>SL</th>
+            <th>SW</th>
+            <th>PL</th>
+            <th>PW</th>
+            <th>Prediction</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data %}
+          <tr>
+            <td>{{ row.id }}</td>
+            <td>{{ row.sl }}</td>
+            <td>{{ row.sw }}</td>
+            <td>{{ row.pl }}</td>
+            <td>{{ row.pw }}</td>
+            <td>{{ row.prediction }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p class="no-records">No records found.</p>
+      {% endif %}
+      <a href="{{ url_for('index') }}" class="back-btn">← Back to Form</a>
+    </div>
+  </body>
+</html>

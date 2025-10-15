@@ -1,0 +1,77 @@
+/* style2.css - For records.html */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #99edcc, #9ac4f8);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #ffffffcc;
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+}
+
+h1 {
+  color: #0077b6;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+table th,
+table td {
+  border: 1px solid #9ad9e2;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+table th {
+  background-color: #00b4d8;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tr:hover {
+  background-color: #e6f7ff;
+}
+
+.no-records {
+  font-size: 18px;
+  color: #0077b6;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #00b4d8;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #0077b6;
+}

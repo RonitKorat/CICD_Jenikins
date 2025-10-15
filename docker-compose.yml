@@ -1,0 +1,20 @@
+services:
+  db_app:
+    build: ./db_app
+    container_name: db_app6
+    ports:
+      - "5001:5001"
+    volumes:
+      - db_data:/app/data #working directory when we create the container
+     
+  web_app:
+    build: ./web_app
+    container_name: web_app6
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db_app
+    volumes:
+      - db_data:/app/data
+volumes:
+  db_data:
