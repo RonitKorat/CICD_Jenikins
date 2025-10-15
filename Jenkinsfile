@@ -5,31 +5,32 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main', url: 'https://github.com/RonitKorat/CICD_Jenikins.git'
-
             }
         }
+
         stage('Build Docker Images') {
             steps {
-                sh 'docker-compose build'
+                bat 'docker-compose build'
             }
         }
 
         stage('Run Containers') {
             steps {
-                sh 'docker-compose up -d'
+                bat 'docker-compose up -d'
             }
         }
 
         stage('Run Tests') {
             steps {
-                sh 'echo "Running tests..."'
-                // you can replace with actual pytest commands
+                bat 'echo Running tests...'
+                // Replace with actual test commands like:
+                // bat 'pytest'
             }
         }
 
         stage('Cleanup') {
             steps {
-                sh 'docker-compose down'
+                bat 'docker-compose down'
             }
         }
     }
