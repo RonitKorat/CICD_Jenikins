@@ -4,10 +4,10 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git 'https://github.com/RonitKorat/CICD_Jenikins.git'
+                git branch: 'main', url: 'https://github.com/RonitKorat/CICD_Jenikins.git'
+
             }
         }
-
         stage('Build Docker Images') {
             steps {
                 sh 'docker-compose build'
